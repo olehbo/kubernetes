@@ -15,7 +15,6 @@ metadata:
   uid: 0fc4b053-44a5-47d1-ad75-dce185f39464
 spec:
   progressDeadlineSeconds: 600
-  replicas: 3
   revisionHistoryLimit: 10
   selector:
     matchLabels:
