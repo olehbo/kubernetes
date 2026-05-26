@@ -31,7 +31,7 @@ spec:
         app: synergychat-web
     spec:
       containers:
-      - image: docker.io/bootdotdev/synergychat-web:latest
+      - image: bootdotdev/synergychat-web:latest
         imagePullPolicy: Always
         name: synergychat-web
         resources: {}
@@ -39,7 +39,7 @@ spec:
         terminationMessagePolicy: File
         envFrom:
           - configMapRef: 
-              name: web-configmap
+              name: synergychat-web-configmap
       dnsPolicy: ClusterFirst
       restartPolicy: Always
       schedulerName: default-scheduler

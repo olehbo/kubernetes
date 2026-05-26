@@ -7,7 +7,6 @@ spec:
     - name: app-gateway
   hostnames:
     - "synchatapi.internal"
-    - "synchatapi.internal:8080"
   rules:
     - matches:
         - path:
